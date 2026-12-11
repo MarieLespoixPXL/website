@@ -3,6 +3,19 @@
     font-family: 'Montserrat', sans-serif;
 }
 
+
+header{
+    background-color: yellow;
+    padding: 80px;
+    text-align: left;
+}
+.head{
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+
+}
+
 .fotos{
     display: flex;
     flex-direction: row;
@@ -19,7 +32,4 @@ a{
 }
 a:hover{
     color: yellow;
-}
-div{
-    padding: 10px;
 }
