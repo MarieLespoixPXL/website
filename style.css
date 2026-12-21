@@ -3,24 +3,30 @@
     font-family: 'Montserrat', sans-serif;
 }
 
-
 header{
     background-color: yellow;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
     padding: 80px;
-    text-align: left;
+    gap: 40px;
 }
-
-.head{
+.content{
     flex: 1;
-    background-color: white;
-    border-radius: 10px;
-    padding: 20px;
-    width: 500px;
-
 }
-.box{
-    background-color: white;
-    width: 50px;
+header img{
+    width: 800px;
+    height: auto;
+}
+.about{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px;
+    gap: 40px;
+}
+.projects h1{
+    text-align: center;
 }
 
 .fotos{
@@ -30,13 +36,14 @@ header{
     gap: 1rem;
     padding: 1rem;
 }
-a{
-    color: white;
-    background-color: cornflowerblue;
-    padding: 8px;
+.button-container {
+    text-align: center;
+    margin-top: 20px;
+}
+button{
+    background-color: yellow;
+    border: none;
+    padding: 10px ;
     border-radius: 10px;
+}
 
-}
-a:hover{
-    color: yellow;
-}
