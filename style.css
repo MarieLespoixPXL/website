@@ -4,9 +4,12 @@
 }
 
 
+
+
 .content{
-    text-align: center;
+    text-align: left;
     position: absolute;
+    font-size: large;
     top: 50%;
     left: 15%;
     transform: translate(-50%, -50%);
@@ -36,14 +39,21 @@ header img{
     text-align: center;
 }
 
-.fotos{
+.mijnWerk{
     display: flex;
     flex-direction: row;
     justify-content: center;
     gap: 10%;
     padding: 1rem;
-
+    margin: 0 auto;
 }
+.item{
+    text-align: center;
+    width: 50%;
+}
+
+
+
 .button-container {
     text-align: center;
     margin-top: 20px;
@@ -58,10 +68,10 @@ button{
 footer{
 
     background-color: #FFEC44;
-    height: 500px;
     display: flex;
-    align-items: center;
     justify-content: space-between;
-    padding: 80px;
+    align-items: flex-start;
+    padding: 200px 5%;
+
 
 }
