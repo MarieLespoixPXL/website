@@ -24,8 +24,10 @@ header img{
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 80px;
-    gap: 40px;
+    padding: 60px;
+    gap: 10px;
+    background-color: #FFEC44;
+
 }
 .content2{
     flex: 1;
@@ -47,9 +49,19 @@ header img{
     margin-top: 20px;
 }
 button{
-    background-color: yellow;
+    background-color: #FFEC44;
     border: none;
     padding: 10px ;
     border-radius: 10px;
+    margin: 50px;
 }
+footer{
 
+    background-color: #FFEC44;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px;
+
+}
